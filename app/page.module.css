@@ -1,0 +1,105 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.content {
+  max-width: 56rem;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 1.125rem;
+}
+
+.settingsCard {
+  margin-bottom: 1.5rem;
+}
+
+.topicsCard {
+  margin-bottom: 1.5rem;
+}
+
+.topicsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.topicsList {
+  max-height: 24rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.topicItem {
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.topicItem:hover {
+  background-color: #f0f9ff;
+  border-color: #7dd3fc;
+}
+
+.topicItemSelected {
+  background-color: #f0f9ff;
+  border-color: #0284c7;
+}
+
+.topicContent {
+  flex: 1;
+}
+
+.topicTitle {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.topicDescription {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actionButton {
+  font-size: 0.875rem;
+  padding: 0.25rem 0.75rem;
+  font-weight: 500;
+}
+
+.startButton {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+

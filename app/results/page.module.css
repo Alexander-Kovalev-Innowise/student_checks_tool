@@ -1,0 +1,122 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.content {
+  max-width: 64rem;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 1.125rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.statCard {
+  text-align: center;
+}
+
+.statValue {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  color: #64748b;
+}
+
+.resultsCard {
+  margin-bottom: 1.5rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableHeader {
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.tableHeaderCell {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.tableHeaderCellRight {
+  text-align: right;
+}
+
+.tableRow {
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.2s;
+}
+
+.tableRow:hover {
+  background-color: #f8fafc;
+}
+
+.tableCell {
+  padding: 1rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.tableCellTitle {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.tableCellRight {
+  text-align: right;
+  color: #475569;
+  font-weight: 600;
+}
+
+.tableFooter {
+  background-color: #f0f9ff;
+  font-weight: 700;
+}
+
+.tableFooterCell {
+  padding: 1rem;
+  color: #1e293b;
+}
+
+.tableFooterCellRight {
+  text-align: right;
+  color: #0284c7;
+}
+
+.restartButton {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+

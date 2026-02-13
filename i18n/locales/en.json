@@ -1,0 +1,51 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "back": "Back",
+    "next": "Next",
+    "start": "Start",
+    "finish": "Finish",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All"
+  },
+  "home": {
+    "title": "Student Checks Tool",
+    "subtitle": "Select topics for theoretical check",
+    "numberOfQuestions": "Number of questions for discussion:",
+    "selectTopics": "Select topics:",
+    "startCheck": "Start check",
+    "topicsSelected": "topics selected",
+    "selectAtLeastOne": "Please select at least one topic"
+  },
+  "warning": {
+    "title": "Warning!",
+    "subtitle": "Before starting the check, make sure that:",
+    "cameraReady": "Camera is set up and recording has started",
+    "readyToAnswer": "You are ready to answer questions",
+    "topicsSelected": "You have selected {count} topics for discussion",
+    "startCheck": "Start check"
+  },
+  "check": {
+    "questionProgress": "Question {current} of {total}",
+    "topic": "Topic",
+    "subtopic": "Subtopic",
+    "guidingQuestions": "Guiding questions:",
+    "previousQuestion": "Previous question",
+    "nextQuestion": "Next question",
+    "finishCheck": "Finish check"
+  },
+  "results": {
+    "title": "Check Results",
+    "subtitle": "Statistics for all questions",
+    "questionsCompleted": "Questions completed",
+    "totalTime": "Total time",
+    "averageTime": "Average time",
+    "detailedStats": "Detailed statistics",
+    "questionNumber": "№",
+    "question": "Question",
+    "timeSpent": "Time spent",
+    "total": "Total:",
+    "startNewCheck": "Start new check"
+  }
+}
+
